@@ -130,3 +130,17 @@ To provide a centralized platform for monitoring software deployment readiness, 
 ---
 
 **ReleaseRadar — Monitor. Analyze. Deploy with Confidence.**
+
+## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Project Management
+![Projects](screenshots/projects.png)
+
+### Risk Analysis
+![Risk Analysis](screenshots/risk-analysis.png)
+
+### Reports
+![Reports](screenshots/reports.png)
